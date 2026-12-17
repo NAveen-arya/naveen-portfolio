@@ -62,15 +62,10 @@ My-Portfolio/
 - resume.pdf
 - README.md
 
-## Run Locally
-
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
-3. Open index.html using Live Server.
 
 ## Contact
 
-- LinkedIn: Add your LinkedIn profile URL
+-Email-naveen94708@gmail.com
 - GitHub: https://github.com/NAveen-arya
 
 ---
